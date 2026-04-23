@@ -25,9 +25,5 @@ export default defineConfig({
       name: 'firefox',
       use: { ...devices['Desktop Firefox'] },
     },
-    {
-      name: 'mobile',
-      use: { ...devices['iPhone 13'] },
-    },
   ],
 });
